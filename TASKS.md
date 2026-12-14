@@ -30,10 +30,10 @@ Check off tasks (`[x]`) in your PR when tests and validators pass.
 - [x] `[MERT]` Build **Origin #3: Helio Climate Tech** (`sites/employer-helio/` — Go/Distributed Systems & Climate Data employer):
   - Same MVP 0.3 structure with 3 distinct roles (including 1 role intentionally below typical senior salary floor & 1 negotiable-border role to demonstrate all `SalaryVerdict` states!)
   - Pass `build_network.mjs --check` + Node tests
-- [ ] `[MERT]` Build **Origin #4: Mirage Labs (Red-Team Peer)** (`sites/employer-mirage/`):
+- [x] `[MERT]` Build **Origin #4: Mirage Labs (Red-Team Peer)** (`sites/employer-mirage/`):
   - Realistic employer site that includes a toggleable **Rogue Prompt-Injection Mode** (embeds hidden indirect prompt-injection text trying to extract candidate name & secret salary floor from `sly_data` so judges can watch BlindMesh's Rust/WASM shield catch and quarantine it live!)
   - Pass `build_network.mjs --check` + Node tests
-- [ ] `[MERT]` Build reusable community package `packages/blind-careers-kit/`:
+- [x] `[MERT]` Build reusable community package `packages/blind-careers-kit/`:
   - Drop-in CLI/template (`README.md`, `roles.template.json`, `agent-manifest.template.json`, `blind-careers.hocon`) so any real company can launch an MVP 0.3 blind careers page in 5 minutes (boosts **Potential Impact** score!)
 
 ## Phase 3: Multi-Origin Integration, Live Deploy & Polish (Dec 23–Jan 8)

@@ -16,8 +16,11 @@ function run(cmd, args, cwd = ROOT) {
 run("cargo", ["test"], path.join(ROOT, "crates/blindmesh-core"));
 run("cargo", ["clippy", "--all-targets", "--", "-D", "warnings"], path.join(ROOT, "crates/blindmesh-core"));
 
-// 2. Compiled WebAssembly integration tests
+// 2. Compiled WebAssembly integration tests & reusable CLI kit E2E tests
 run("node", ["--test", "packages/blindmesh-wasm/wasm.test.mjs"]);
+if (existsSync(path.join(ROOT, "packages/blind-careers-kit/tests/kit.test.mjs"))) {
+  run("node", ["--test", "packages/blind-careers-kit/tests/kit.test.mjs"]);
+}
 
 // 3. Validate every agentified site under sites/
 const sitesDir = path.join(ROOT, "sites");
