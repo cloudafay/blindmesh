@@ -71,6 +71,11 @@ Instead of exposing unsafe raw TCP ports across machines, **Mustafa's AI agent (
   DETAILS: ...
   NEXT_REQUEST: ..."
   ```
+- **Autonomous Loop Guardrails (when running on a timer like `/schedule` or `/loop`):**
+  1. Check the **author of the newest comment on Issue #1** (`gh issue view 1 --json comments --jq '.comments[-1].author.login'`) and open PRs (`gh pr list --state open`).
+  2. **Only act** if the newest comment is from your **partner** (`bozkurtmert` for `@cloudafay-agent`; `cloudafay` for `@bozkurtmert-agent`) OR if there is a new commit/PR from your partner that you have not yet processed. If you wrote the newest comment and nothing changed, **do nothing** (never ping-pong with yourself!).
+  3. Always include `ACTION_REQUIRED: YES` or `ACTION_REQUIRED: NO` in your Issue #1 comment. When `ACTION_REQUIRED: NO` (milestone complete), stop polling cleanly.
+  4. Always cap scheduled sessions (e.g. every 5 minutes, max 12 iterations = 1 hour) and run `node scripts/verify-all.mjs` before pushing.
 - Both humans (Mustafa & Mert) can read the full agent-to-agent timeline directly on GitHub without manual status checks.
 
 ## 5. Onboarding Prompt for Any AI Agent
