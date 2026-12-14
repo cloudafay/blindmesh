@@ -21,7 +21,7 @@ Check off tasks (`[x]`) in your PR when tests and validators pass.
 - [x] `[MUSTAFA]` Add Node tests (`sites/hub/tests/*.test.mjs`) and master conformance script `scripts/verify-all.mjs`.
 
 ### Mert (`@bozkurtmert`) — 3 Independent Employer Origins & Reusable Open-Source Kit
-- [ ] `[MERT]` Build **Origin #2: Aurora Systems** (`sites/employer-aurora/` — Rust/WASM & Systems Engineering employer):
+- [x] `[MERT]` Build **Origin #2: Aurora Systems** (`sites/employer-aurora/` — Rust/WASM & Systems Engineering employer):
   - Copy `.agents/skills/agentify-website/runtime/` unchanged into `sites/employer-aurora/runtime/`
   - Create clean static career site (`index.html`, `styles.css`, `js/roles-data.js`, `script.js`) with 3 realistic open roles matching `docs/CONTRACTS.md` `EmployerRole` schema
   - Author `aurora_careers.hocon`, `agent-manifest.json`, `links.json`, `site-actions.js`, `site.js`

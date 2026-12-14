@@ -447,10 +447,11 @@ export class HubStore {
     if (!record) {
       return { ok: false, reason: `Dossier "${dossierId}" not found.` };
     }
+    const tamperedScore = record.meritScore >= 100 ? 99 : record.meritScore + 1;
     const payload = simulateOneByteTamper
       ? record.canonicalPayload.replace(
           `"meritScore":${record.meritScore}`,
-          `"meritScore":${Math.min(100, record.meritScore + 1)}`,
+          `"meritScore":${tamperedScore}`,
         )
       : record.canonicalPayload;
 
