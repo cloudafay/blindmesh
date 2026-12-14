@@ -163,6 +163,7 @@ code, pre, .mono-val, .mono-pill, .seal-hash {
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 20px;
+  min-width: 0;
 }
 
 .panel-head,
@@ -469,6 +470,8 @@ code, pre, .mono-val, .mono-pill, .seal-hash {
   cursor: pointer;
   padding: 2px 4px;
   text-decoration: underline;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .btn-link:disabled {
@@ -871,7 +874,7 @@ body > dialog button { margin-right: 8px; }
   cursor: pointer;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1120px) {
   .desk-grid {
     grid-template-columns: 1fr;
   }

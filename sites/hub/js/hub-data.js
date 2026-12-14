@@ -156,7 +156,7 @@ export class HubData {
       work_mode_preference: "remote",
       skills: ["Rust", "WebAssembly", "Go", "Distributed Systems", "TypeScript"],
       evidence_summary:
-        "Name: Deniz Kaya\nUniversity: Istanbul Technical University\nLocation: Istanbul\nGender: Non-disclosed\nBuilt a zero-allocation Rust WebAssembly cryptography core and concurrent Go streaming pipelines handling 50k events/sec. Contact deniz.kaya@example.org or https://linkedin.com/in/denizkaya.",
+        "Name: Deniz Kaya\nUniversity: Istanbul Technical University\nLocation: Istanbul\nGender: Non-disclosed\nBuilt a zero-allocation Rust WebAssembly cryptography core and concurrent Go streaming pipelines handling 50k events/sec. Contact deniz.kaya@example.org, +905551234567, or https://linkedin.com/in/denizkaya.",
     },
     backend: {
       label: "Go Distributed Backend Engineer",
