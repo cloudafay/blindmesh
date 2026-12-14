@@ -1,0 +1,82 @@
+{
+  "employer": "Helio Climate Tech",
+  "origin": "https://blindmesh-helio.kaosbey21.workers.dev",
+  "policy": {
+    "blind_hiring": true,
+    "pii_rejected": [
+      "name",
+      "email",
+      "phone",
+      "university",
+      "city",
+      "min_salary_usd"
+    ],
+    "requires_sha256_merit_seal": true,
+    "salary_transparency": "Every Helio Climate Tech engineering role publishes its full USD base band upfront so candidates check overlap privately on their own device.",
+    "summary": "Helio Climate Tech reviews candidates solely on verified engineering merit, private salary-band compatibility verdicts, and SHA-256 blind merit seals. Personal identifiers and private salary floors are strictly rejected."
+  },
+  "roles": [
+    {
+      "role_id": "helio-go-01",
+      "employer_name": "Helio Climate Tech",
+      "employer_origin": "https://blindmesh-helio.kaosbey21.workers.dev",
+      "title": "Backend Distributed Systems Engineer (Go)",
+      "salary_min_usd": 105000,
+      "salary_max_usd": 138000,
+      "min_years": 3,
+      "work_mode": "remote",
+      "required_skills": [
+        "Go",
+        "Distributed Systems"
+      ],
+      "preferred_skills": [
+        "Rust",
+        "PostgreSQL",
+        "TypeScript"
+      ],
+      "description": "Stream real-time renewable grid telemetry and build fault-tolerant dispatch pipelines in Go.",
+      "careers_url": "https://blindmesh-helio.kaosbey21.workers.dev/"
+    },
+    {
+      "role_id": "helio-data-02",
+      "employer_name": "Helio Climate Tech",
+      "employer_origin": "https://blindmesh-helio.kaosbey21.workers.dev",
+      "title": "Climate Telemetry & Carbon Pipeline Engineer",
+      "salary_min_usd": 94000,
+      "salary_max_usd": 110000,
+      "min_years": 3,
+      "work_mode": "hybrid",
+      "required_skills": [
+        "Go",
+        "PostgreSQL"
+      ],
+      "preferred_skills": [
+        "Distributed Systems",
+        "TypeScript",
+        "TimescaleDB"
+      ],
+      "description": "Architect verifiable regional grid carbon-intensity indices and deterministic ingestion pipelines for utility partners.",
+      "careers_url": "https://blindmesh-helio.kaosbey21.workers.dev/"
+    },
+    {
+      "role_id": "helio-fe-02",
+      "employer_name": "Helio Climate Tech",
+      "employer_origin": "https://blindmesh-helio.kaosbey21.workers.dev",
+      "title": "Product Engineer (TypeScript & Data Viz)",
+      "salary_min_usd": 82000,
+      "salary_max_usd": 96000,
+      "min_years": 2,
+      "work_mode": "remote",
+      "required_skills": [
+        "TypeScript",
+        "HTML/CSS"
+      ],
+      "preferred_skills": [
+        "Go",
+        "WebAssembly"
+      ],
+      "description": "Craft fast, accessible grid visualization tools that run directly in standard web browsers.",
+      "careers_url": "https://blindmesh-helio.kaosbey21.workers.dev/"
+    }
+  ]
+}

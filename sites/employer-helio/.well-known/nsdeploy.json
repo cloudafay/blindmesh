@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "helio_careers",
+      "front_man": "helio_careers_assistant",
+      "aliases": [
+        "helio_careers",
+        "helio_careers_assistant"
+      ],
+      "url": "helio_careers"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helio Climate Tech — Grid Engineering Careers</title>
+  <meta name="description" content="Open Go distributed systems, climate telemetry, and browser data-visualization roles at Helio Climate Tech with transparent USD compensation bands and zero-PII blind merit intake.">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand-mark" href="#top">
+        <span class="brand-sun" aria-hidden="true"></span>
+        <span class="brand-name">Helio Climate Tech</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#bands">Salary bands</a>
+        <a href="#roles">Open roles</a>
+        <a href="#apply">Submit blind dossier</a>
+        <a href="#assistant">Careers assistant</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Engineer clean-grid telemetry with open pay bands and blind merit review.</h1>
+        <p class="hero-lead">
+          Helio Climate Tech builds high-throughput Go dispatch pipelines and regional carbon-intensity indices
+          for renewable power grids. We publish exact USD base compensation ranges on every role so your
+          BlindMesh Hub can verify salary overlap locally without disclosing your floor or identity.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#roles">Explore open roles</a>
+          <a class="btn-secondary" href="#apply">Submit a blind dossier</a>
+        </div>
+      </div>
+
+      <aside class="policy-card" id="policy" aria-labelledby="policy-heading">
+        <h2 id="policy-heading">Zero-PII blind intake protocol</h2>
+        <p id="policy-summary" class="policy-summary">
+          Helio Climate Tech reviews candidates solely on verified engineering merit, private salary-band compatibility verdicts, and SHA-256 blind merit seals. Personal identifiers and private salary floors are strictly rejected.
+        </p>
+        <dl class="policy-rules">
+          <div>
+            <dt>Required blind fields</dt>
+            <dd>Role ID, merit score (0–100), salary band verdict, and 64-character SHA-256 blind merit seal.</dd>
+          </div>
+          <div>
+            <dt>Strictly refused fields</dt>
+            <dd>Candidate name, email address, phone number, university, city, and private minimum salary floor.</dd>
+          </div>
+          <div>
+            <dt>Public JSON feed</dt>
+            <dd><a id="roles-feed-link" href="./roles.json">roles.json</a> (EmployerRole schema, CORS enabled)</dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <section id="bands" class="bands-strip" aria-labelledby="bands-heading">
+      <div class="bands-head">
+        <h2 id="bands-heading">Published compensation bands across our 3 engineering tracks</h2>
+        <p>Compare bands against your private floor locally in BlindMesh Hub before applying.</p>
+      </div>
+      <div class="bands-grid">
+        <div class="band-item">
+          <span class="band-role">Backend Distributed Systems (Go)</span>
+          <strong class="band-range">$105,000 - $138,000 USD</strong>
+          <span class="band-meta">Remote, 3+ years experience</span>
+        </div>
+        <div class="band-item">
+          <span class="band-role">Climate Telemetry &amp; Carbon Pipeline</span>
+          <strong class="band-range">$94,000 - $110,000 USD</strong>
+          <span class="band-meta">Hybrid, 3+ years experience</span>
+        </div>
+        <div class="band-item">
+          <span class="band-role">Product Engineer (TypeScript &amp; Data Viz)</span>
+          <strong class="band-range">$82,000 - $96,000 USD</strong>
+          <span class="band-meta">Remote, 2+ years experience</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="roles" class="roles-section" aria-labelledby="roles-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="roles-heading">Open engineering roles</h2>
+          <p id="roles-count" class="section-sub" role="status">Showing 3 of 3 open roles.</p>
+        </div>
+
+        <form id="filter-form" class="filter-bar" aria-label="Filter open roles">
+          <div class="filter-field">
+            <label for="filter-work-mode">Work mode</label>
+            <select id="filter-work-mode" name="work_mode">
+              <option value="all" selected>All work modes</option>
+              <option value="remote">Remote</option>
+              <option value="hybrid">Hybrid</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filter-skill">Skill or keyword</label>
+            <input id="filter-skill" name="skill" type="text" maxlength="40" placeholder="e.g. Go, PostgreSQL, TypeScript">
+          </div>
+          <div class="filter-buttons">
+            <button id="filter-apply-btn" type="submit" class="btn-primary">Filter roles</button>
+            <button id="filter-reset-btn" type="button" class="btn-secondary">Show all</button>
+          </div>
+        </form>
+      </div>
+
+      <p id="filter-error" class="form-error" role="alert" hidden></p>
+      <div id="roles-list" class="roles-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="apply" class="apply-section" aria-labelledby="apply-heading">
+      <div class="apply-grid">
+        <div class="apply-intro">
+          <h2 id="apply-heading">Submit a blind merit dossier</h2>
+          <p>
+            Submit the cryptographically sealed merit output generated locally by your BlindMesh Candidate Hub,
+            or enter a valid 64-character SHA-256 blind merit seal below.
+          </p>
+          <p class="privacy-callout">
+            Any optional pseudonymous blind-inbox alias entered below stays strictly inside this browser session
+            on Helio Climate Tech's origin and is never echoed back to external callers.
+          </p>
+          <div id="receipt-panel" class="receipt-panel" hidden>
+            <h3>Latest blind dossier receipt</h3>
+            <p id="receipt-reference" class="receipt-ref"></p>
+            <p id="receipt-summary"></p>
+            <p id="receipt-note" class="receipt-note"></p>
+          </div>
+          <div class="ledger-block">
+            <h3>Submitted dossiers in this session</h3>
+            <p id="applications-empty" class="muted">No blind dossiers submitted yet in this browser session.</p>
+            <ul id="applications-list" class="applications-list"></ul>
+          </div>
+        </div>
+
+        <form id="blind-apply-form" class="apply-form" novalidate>
+          <p id="apply-error" class="form-error" role="alert" hidden></p>
+
+          <div class="field">
+            <label for="apply-role-id">Role</label>
+            <select id="apply-role-id" name="role_id" required>
+              <option value="helio-go-01">Backend Distributed Systems Engineer (Go) — helio-go-01</option>
+              <option value="helio-data-02">Climate Telemetry &amp; Carbon Pipeline Engineer — helio-data-02</option>
+              <option value="helio-fe-02">Product Engineer (TypeScript &amp; Data Viz) — helio-fe-02</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="apply-merit-score">Merit score (0–100)</label>
+              <input id="apply-merit-score" name="merit_score" type="number" min="0" max="100" step="1" required placeholder="91">
+            </div>
+
+            <div class="field">
+              <label for="apply-salary-verdict">Salary band verdict</label>
+              <select id="apply-salary-verdict" name="salary_verdict" required>
+                <option value="STRONG_OVERLAP">Strong band overlap (STRONG_OVERLAP)</option>
+                <option value="NEGOTIABLE_BORDER">Negotiable band border (NEGOTIABLE_BORDER)</option>
+                <option value="BELOW_CANDIDATE_FLOOR">Below candidate floor (BELOW_CANDIDATE_FLOOR)</option>
+                <option value="UNPUBLISHED_BAND">Unpublished band (UNPUBLISHED_BAND)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="apply-blind-seal">SHA-256 blind merit seal (64 hex characters)</label>
+            <input id="apply-blind-seal" name="blind_merit_seal" type="text" maxlength="64" required spellcheck="false" autocomplete="off" placeholder="e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855">
+          </div>
+
+          <div class="field">
+            <label for="apply-inbox-token">Optional blind inbox alias (pseudonymous, no email or phone)</label>
+            <input id="apply-inbox-token" name="blind_inbox_token" type="text" maxlength="64" autocomplete="off" placeholder="e.g. grid-relay-204">
+          </div>
+
+          <div class="form-actions">
+            <button id="apply-submit-btn" type="submit" class="btn-primary">Submit blind dossier</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask Helio Climate Tech</h2>
+      <p>Ask about our Go distributed systems, climate telemetry, and frontend data-viz roles, compare published USD salary bands, filter open roles, or submit a PII-free blind merit dossier.</p>
+      <p class="assistant-note">Your messages and this page's public role data go to the LLM provider you choose in the settings below. You confirm every blind dossier submission before it is recorded.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>Helio Climate Tech — Open Agentic Web MVP Profile 0.3 employer node (<span class="mono">helio_careers</span>).</p>
+      <p id="footer-contact">Consult our published role bands or agent manifest for machine-readable blind intake specs.</p>
+    </div>
+  </footer>
+</body>
+</html>
