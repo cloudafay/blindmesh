@@ -1,0 +1,78 @@
+{
+  "brand": "{{COMPANY_NAME}} Careers Assistant",
+  "networks": [
+    {
+      "name": "{{NETWORK_NAME}}",
+      "front_man": "{{FRONT_AGENT}}",
+      "hocon": "./{{NETWORK_NAME}}.network.json",
+      "description": "Explore {{COMPANY_NAME}}'s open engineering roles, published USD salary bands, and zero-PII blind merit dossier intake.",
+      "tags": [
+        "agentified-website",
+        "blindmesh",
+        "blind-careers-kit"
+      ],
+      "sample_queries": [
+        "What open engineering roles does {{COMPANY_NAME}} publish, and what are their USD salary bands?",
+        "Which open roles are remote?",
+        "How does {{COMPANY_NAME}}'s zero-PII blind hiring policy work?",
+        "Can you accept my resume PDF by email or collect my personal phone number?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local or bridge-shared {{COMPANY_NAME}} actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "{{NETWORK_NAME}}",
+    "front_man": "{{FRONT_AGENT}}",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "{{PRIMARY_COLOR}}"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "{{NETWORK_NAME}}",
+        "front_man": "{{FRONT_AGENT}}",
+        "aliases": [
+          "{{NETWORK_NAME}}",
+          "{{FRONT_AGENT}}"
+        ],
+        "url": "{{NETWORK_NAME}}"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_open_roles",
+      "submit_blind_application"
+    ]
+  }
+}

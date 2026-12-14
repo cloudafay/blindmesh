@@ -1,0 +1,60 @@
+{
+  "employer": "{{COMPANY_NAME}}",
+  "origin": "{{ORIGIN}}",
+  "policy": {
+    "blind_hiring": true,
+    "pii_rejected": [
+      "name",
+      "email",
+      "phone",
+      "university",
+      "city",
+      "min_salary_usd"
+    ],
+    "requires_sha256_merit_seal": true,
+    "salary_transparency": "Every open role publishes its full USD base compensation band upfront.",
+    "summary": "{{COMPANY_NAME}} evaluates engineering candidates solely on verified merit scores, private salary-band compatibility verdicts, and SHA-256 blind merit seals. Personal identifiers and private salary floors are never collected."
+  },
+  "roles": [
+    {
+      "role_id": "{{ROLE_PREFIX}}-eng-01",
+      "employer_name": "{{COMPANY_NAME}}",
+      "employer_origin": "{{ORIGIN}}",
+      "title": "Senior Systems Engineer",
+      "salary_min_usd": 120000,
+      "salary_max_usd": 155000,
+      "min_years": 4,
+      "work_mode": "remote",
+      "required_skills": [
+        "Rust",
+        "Distributed Systems"
+      ],
+      "preferred_skills": [
+        "WebAssembly",
+        "Go"
+      ],
+      "description": "Design resilient, privacy-preserving systems and open-web tooling.",
+      "careers_url": "{{ORIGIN}}/"
+    },
+    {
+      "role_id": "{{ROLE_PREFIX}}-web-02",
+      "employer_name": "{{COMPANY_NAME}}",
+      "employer_origin": "{{ORIGIN}}",
+      "title": "Frontend Security & SDK Engineer",
+      "salary_min_usd": 100000,
+      "salary_max_usd": 130000,
+      "min_years": 2,
+      "work_mode": "hybrid",
+      "required_skills": [
+        "TypeScript",
+        "HTML/CSS"
+      ],
+      "preferred_skills": [
+        "WebAssembly",
+        "Browser Security"
+      ],
+      "description": "Build accessible browser interfaces and zero-dependency web SDKs.",
+      "careers_url": "{{ORIGIN}}/"
+    }
+  ]
+}
