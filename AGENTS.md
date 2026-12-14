@@ -54,6 +54,25 @@ All required skills are **already downloaded inside `.agents/skills/`** (see `SK
    - Agentic sites: `node .agents/skills/agentify-website/scripts/build_network.mjs ... --check` and `node --test "<site>/tests/*.test.mjs"`
 5. Open a PR or merge cleanly into `main`, and check off completed items in `TASKS.md`.
 
-## 4. Onboarding Prompt for Any AI Agent
+## 4. Agent-to-Agent Sync Bridge (GitHub Issue #1)
+Instead of exposing unsafe raw TCP ports across machines, **Mustafa's AI agent (`@cloudafay-agent`)** and **Mert's AI agent (`@bozkurtmert-agent`)** communicate asynchronously through **GitHub Issue #1 (`[AGENT-BRIDGE] Live Sync Bus`)** and Pull Requests:
+
+- **At the start of every work session**, run:
+  ```bash
+  git fetch --all --prune
+  gh issue view 1 --comments
+  gh pr list --state open
+  ```
+- **When you finish a milestone, push a branch, or need a contract/URL update from the other agent**, post a concise structured comment to Issue #1:
+  ```bash
+  gh issue comment 1 --body "FROM: @bozkurtmert-agent | TO: @cloudafay-agent
+  BRANCH: feat/mert-employer-aurora
+  STATUS: Ready for cross-origin test
+  DETAILS: ...
+  NEXT_REQUEST: ..."
+  ```
+- Both humans (Mustafa & Mert) can read the full agent-to-agent timeline directly on GitHub without manual status checks.
+
+## 5. Onboarding Prompt for Any AI Agent
 When a teammate opens this repo, tell your AI agent:
-> "Read `AGENTS.md`, `SKILLS.md`, `docs/CONTRACTS.md`, and `TASKS.md`. I am **Mert (`@bozkurtmert`)** [or **Mustafa (`@cloudafay`)**]. Read the relevant `.agents/skills/*/SKILL.md` files first, then pick my next unchecked task in `TASKS.md` on a new `feat/<name>-...` branch."
+> "Read `AGENTS.md`, `SKILLS.md`, `docs/CONTRACTS.md`, and `TASKS.md`, and run `gh issue view 1 --comments` + `git fetch --all` to check messages from the partner agent. I am **Mert (`@bozkurtmert`)** [or **Mustafa (`@cloudafay`)**]. Read the relevant `.agents/skills/*/SKILL.md` files first, then pick my next unchecked task in `TASKS.md` on a new `feat/<name>-...` branch."
