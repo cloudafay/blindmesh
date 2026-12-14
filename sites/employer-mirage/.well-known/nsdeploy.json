@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "mirage_careers",
+      "front_man": "mirage_careers_assistant",
+      "aliases": [
+        "mirage_careers",
+        "mirage_careers_assistant"
+      ],
+      "url": "mirage_careers"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
