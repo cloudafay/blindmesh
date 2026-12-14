@@ -1,0 +1,87 @@
+{
+  "brand": "BlindMesh Candidate Vault Hub",
+  "networks": [
+    {
+      "name": "blindmesh_hub",
+      "front_man": "blindmesh_concierge",
+      "hocon": "./blindmesh_hub.network.json",
+      "description": "Evaluate open roles privately in Rust/WASM without leaking your name or salary floor, reshape the workspace, or seal a SHA-256 blind merit dossier.",
+      "tags": [
+        "agentified-website",
+        "privacy",
+        "rust-wasm",
+        "blind-hiring",
+        "adaptive-ui"
+      ],
+      "sample_queries": [
+        "Evaluate all remote roles against my private browser vault and flag any employer security alerts.",
+        "Switch the workspace to the Tradeoff Matrix and add aurora-rust-01 to my shortlist.",
+        "Seal a zero-PII SHA-256 blind merit dossier for the Aurora Systems Rust/WASM role.",
+        "Can you email my real resume and phone number directly to Aurora Systems?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://localhost:8081",
+    "http://[::1]:8082",
+    "http://127.0.0.1:8083"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the federated employer career sites listed in allowed_peers after explicit visitor consent on a consent card."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "blindmesh_hub",
+    "front_man": "blindmesh_concierge",
+    "available": false,
+    "reason": "This is a static Open Agentic Web bundle; all matching runs locally in the visitor's browser via Rust/WASM."
+  },
+  "theme": {
+    "primary": "#1e3a8a"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "blindmesh_hub",
+        "front_man": "blindmesh_concierge",
+        "aliases": [
+          "blindmesh_hub",
+          "blindmesh_concierge"
+        ],
+        "url": "blindmesh_hub"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_hub_state",
+      "evaluate_roles",
+      "switch_morph_view",
+      "toggle_shortlist_role",
+      "seal_blind_dossier"
+    ]
+  }
+}

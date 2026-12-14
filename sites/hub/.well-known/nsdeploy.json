@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "blindmesh_hub",
+      "front_man": "blindmesh_concierge",
+      "aliases": [
+        "blindmesh_hub",
+        "blindmesh_concierge"
+      ],
+      "url": "blindmesh_hub"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

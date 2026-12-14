@@ -12,13 +12,13 @@ Check off tasks (`[x]`) in your PR when tests and validators pass.
 ## Phase 2: 4-Origin Federated Agentic Sites (Dec 16–22)
 
 ### Mustafa (`@cloudafay`) — Candidate Hub (`sites/hub/`) & Master Verification
-- [ ] `[MUSTAFA]` Copy official `.agents/skills/agentify-website/runtime/` unchanged into `sites/hub/runtime/`.
-- [ ] `[MUSTAFA]` Build `sites/hub/` Candidate Vault UI (`index.html`, `styles.css`, `script.js`):
+- [x] `[MUSTAFA]` Copy official `.agents/skills/agentify-website/runtime/` unchanged into `sites/hub/runtime/`.
+- [x] `[MUSTAFA]` Build `sites/hub/` Candidate Vault UI (`index.html`, `styles.css`, `script.js`):
   - Browser-local `sly_data` vault (name, email, phone, university, city, secret `min_salary_usd`, skills, raw CV notes)
   - **Zero-Key Instant Rust/WASM Engine:** Live PII Redaction X-Ray (diff before/after), Private Salary-Band Overlap cards, Rogue Prompt-Injection Shield alert, SHA-256 Receipt Seal + 1-Byte Tamper Test button
   - **Spec §7 Non-Chatbot Adaptive Morph Surface:** Dynamically reshapes between *Radar Overview*, *Tradeoff Matrix*, *Redaction X-Ray*, and *Blind Dispatch* with transparent "Agent Intent Bar" + 1-click Undo
-- [ ] `[MUSTAFA]` Author `sites/hub/blindmesh_hub.hocon`, `agent-manifest.json`, `site-actions.js`, `site.js`, `bridge/bridge-actions.js`, and compile via `build_network.mjs`.
-- [ ] `[MUSTAFA]` Add Node tests (`sites/hub/tests/*.test.mjs`) and master conformance script `scripts/verify-all.mjs`.
+- [x] `[MUSTAFA]` Author `sites/hub/blindmesh_hub.hocon`, `agent-manifest.json`, `site-actions.js`, `site.js`, `bridge/bridge-actions.js`, and compile via `build_network.mjs`.
+- [x] `[MUSTAFA]` Add Node tests (`sites/hub/tests/*.test.mjs`) and master conformance script `scripts/verify-all.mjs`.
 
 ### Mert (`@bozkurtmert`) — 3 Independent Employer Origins & Reusable Open-Source Kit
 - [ ] `[MERT]` Build **Origin #2: Aurora Systems** (`sites/employer-aurora/` — Rust/WASM & Systems Engineering employer):
