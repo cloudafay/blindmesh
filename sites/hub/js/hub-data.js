@@ -120,6 +120,22 @@ export class HubData {
       careers_url: "http://[::1]:8082/",
     },
     {
+      role_id: "helio-data-02",
+      employer_id: "helio",
+      employer_name: "Helio Climate Tech",
+      employer_origin: "http://[::1]:8082",
+      title: "Climate Telemetry & Carbon Pipeline Engineer",
+      salary_min_usd: 94000,
+      salary_max_usd: 110000,
+      min_years: 3,
+      work_mode: "hybrid",
+      required_skills: ["Go", "PostgreSQL"],
+      preferred_skills: ["Distributed Systems", "TypeScript", "TimescaleDB"],
+      description:
+        "Architect verifiable regional grid carbon-intensity indices and deterministic ingestion pipelines for utility partners.",
+      careers_url: "http://[::1]:8082/",
+    },
+    {
       role_id: "helio-fe-02",
       employer_id: "helio",
       employer_name: "Helio Climate Tech",

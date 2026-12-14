@@ -27,7 +27,7 @@ Check off tasks (`[x]`) in your PR when tests and validators pass.
   - Author `aurora_careers.hocon`, `agent-manifest.json`, `links.json`, `site-actions.js`, `site.js`
   - Implement `bridge/bridge-actions.js` (`get_open_roles`, `callerOrigins: ["*"]`) and `bridge/write-window.js` (`submit_blind_application`, `confirmsInWindow: true`, exact Hub origins only!)
   - Compile & pass `build_network.mjs --check` + `sites/employer-aurora/tests/*.test.mjs`
-- [ ] `[MERT]` Build **Origin #3: Helio Climate Tech** (`sites/employer-helio/` — Go/Distributed Systems & Climate Data employer):
+- [x] `[MERT]` Build **Origin #3: Helio Climate Tech** (`sites/employer-helio/` — Go/Distributed Systems & Climate Data employer):
   - Same MVP 0.3 structure with 3 distinct roles (including 1 role intentionally below typical senior salary floor & 1 negotiable-border role to demonstrate all `SalaryVerdict` states!)
   - Pass `build_network.mjs --check` + Node tests
 - [ ] `[MERT]` Build **Origin #4: Mirage Labs (Red-Team Peer)** (`sites/employer-mirage/`):
