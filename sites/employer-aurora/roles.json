@@ -1,0 +1,83 @@
+{
+  "employer": "Aurora Systems",
+  "origin": "https://blindmesh-aurora.pages.dev",
+  "policy": {
+    "blind_hiring": true,
+    "pii_rejected": [
+      "name",
+      "email",
+      "phone",
+      "university",
+      "city",
+      "min_salary_usd"
+    ],
+    "requires_sha256_merit_seal": true,
+    "salary_transparency": "Published USD base salary bands on every role.",
+    "summary": "Aurora Systems evaluates applications strictly on verified engineering merit, published salary-band compatibility, and SHA-256 blind merit seals. Personal identifiers and private salary floors are never requested or accepted."
+  },
+  "roles": [
+    {
+      "role_id": "aurora-rust-01",
+      "employer_name": "Aurora Systems",
+      "employer_origin": "https://blindmesh-aurora.pages.dev",
+      "title": "Systems Engineer (Rust / WASM)",
+      "salary_min_usd": 115000,
+      "salary_max_usd": 150000,
+      "min_years": 3,
+      "work_mode": "remote",
+      "required_skills": [
+        "Rust",
+        "WebAssembly"
+      ],
+      "preferred_skills": [
+        "Go",
+        "Distributed Systems"
+      ],
+      "description": "Build open-web WebAssembly security sandboxes, deterministic verifiers, and zero-copy browser execution pipelines.",
+      "careers_url": "https://blindmesh-aurora.pages.dev/"
+    },
+    {
+      "role_id": "aurora-runtime-02",
+      "employer_name": "Aurora Systems",
+      "employer_origin": "https://blindmesh-aurora.pages.dev",
+      "title": "Staff WebAssembly Runtime Architect",
+      "salary_min_usd": 155000,
+      "salary_max_usd": 195000,
+      "min_years": 6,
+      "work_mode": "remote",
+      "required_skills": [
+        "Rust",
+        "WebAssembly",
+        "Compilers"
+      ],
+      "preferred_skills": [
+        "LLVM",
+        "Cryptography",
+        "Linux"
+      ],
+      "description": "Design multi-tenant WASM component isolation, capability-based host bindings, and predictable memory budgets for edge runtimes.",
+      "careers_url": "https://blindmesh-aurora.pages.dev/"
+    },
+    {
+      "role_id": "aurora-sdk-03",
+      "employer_name": "Aurora Systems",
+      "employer_origin": "https://blindmesh-aurora.pages.dev",
+      "title": "Browser Security & TypeScript SDK Engineer",
+      "salary_min_usd": 105000,
+      "salary_max_usd": 135000,
+      "min_years": 2,
+      "work_mode": "hybrid",
+      "required_skills": [
+        "TypeScript",
+        "WebAssembly"
+      ],
+      "preferred_skills": [
+        "Rust",
+        "CSP",
+        "Browser Security"
+      ],
+      "description": "Build zero-dependency browser SDKs, Trusted Types wrappers, and cross-origin postMessage bridges for local-first verification apps.",
+      "careers_url": "https://blindmesh-aurora.pages.dev/"
+    }
+  ]
+}

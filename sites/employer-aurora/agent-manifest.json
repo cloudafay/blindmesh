@@ -1,0 +1,81 @@
+{
+  "brand": "Aurora Systems Assistant",
+  "networks": [
+    {
+      "name": "aurora_careers",
+      "front_man": "aurora_careers_assistant",
+      "hocon": "./aurora_careers.network.json",
+      "description": "Ask about Aurora Systems' open Rust, WebAssembly, and browser security roles, published USD salary bands, blind hiring rules, or submit a PII-free blind merit dossier.",
+      "tags": [
+        "agentified-website",
+        "blindmesh",
+        "employer-careers"
+      ],
+      "sample_queries": [
+        "What open engineering roles does Aurora Systems have, and what are their published USD salary bands?",
+        "Which roles are remote and require Rust and WebAssembly?",
+        "Filter the open roles list to show only hybrid roles.",
+        "How does Aurora Systems' blind hiring policy work, and what fields are rejected?",
+        "Can you schedule a live technical interview for me or accept my resume by email?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local or bridge-shared Aurora Systems actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "aurora_careers",
+    "front_man": "aurora_careers_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0d5c63"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "aurora_careers",
+        "front_man": "aurora_careers_assistant",
+        "aliases": [
+          "aurora_careers",
+          "aurora_careers_assistant"
+        ],
+        "url": "aurora_careers"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_open_roles",
+      "filter_open_roles",
+      "apply_blind_on_page",
+      "submit_blind_application"
+    ]
+  }
+}

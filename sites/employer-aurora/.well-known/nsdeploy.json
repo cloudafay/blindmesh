@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "aurora_careers",
+      "front_man": "aurora_careers_assistant",
+      "aliases": [
+        "aurora_careers",
+        "aurora_careers_assistant"
+      ],
+      "url": "aurora_careers"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
