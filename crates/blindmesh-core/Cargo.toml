@@ -1,0 +1,21 @@
+[package]
+name = "blindmesh-core"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Deterministic Rust/WASM PII & bias scrubber, private salary-band overlap matcher, and SHA-256 receipt verifier for the Open Agentic Web."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

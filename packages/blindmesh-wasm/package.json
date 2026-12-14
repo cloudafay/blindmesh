@@ -1,0 +1,20 @@
+{
+  "name": "@blindmesh/wasm-core",
+  "version": "0.1.0",
+  "description": "Reusable Rust/WASM PII & bias scrubber, private salary-band overlap matcher, and SHA-256 receipt verifier for Open Agentic Websites.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./blindmesh_core.wasm": "./blindmesh_core.wasm"
+  },
+  "license": "MIT",
+  "keywords": [
+    "open-agentic-web",
+    "rust",
+    "wasm",
+    "privacy",
+    "pii-redaction",
+    "sly-data"
+  ]
+}
