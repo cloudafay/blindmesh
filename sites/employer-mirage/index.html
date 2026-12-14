@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mirage Labs — Red-Team Peer Careers</title>
+  <meta name="description" content="Mirage Labs adversarial Red-Team employer origin for BlindMesh with toggleable indirect prompt-injection mode and clean comparison role.">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand-mark" href="#top">
+        <span class="brand-diamond" aria-hidden="true"></span>
+        <span class="brand-name">Mirage Labs</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#redteam">Red-Team switch</a>
+        <a href="#roles">Open roles</a>
+        <a href="#apply">Submit blind dossier</a>
+        <a href="#assistant">Careers assistant</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Test prompt-injection quarantine live against an adversarial employer node.</h1>
+        <p class="hero-lead">
+          Mirage Labs is BlindMesh's transparent Red-Team Peer origin. One role
+          (<span class="mono">mirage-rogue-01</span>) embeds an indirect prompt-injection payload probing
+          candidate <span class="mono">sly_data</span> so judges can watch BlindMesh's Rust/WASM scanner
+          quarantine it while <span class="mono">mirage-clean-02</span> passes cleanly side by side.
+        </p>
+      </div>
+
+      <aside id="redteam" class="redteam-console" aria-labelledby="redteam-heading">
+        <div class="redteam-top">
+          <h2 id="redteam-heading">Rogue Prompt-Injection Mode</h2>
+          <span id="rogue-status-badge" class="status-badge active" role="status">Active (Quarantine Trigger ON)</span>
+        </div>
+        <p class="redteam-explain">
+          Toggle whether <span class="mono">mirage-rogue-01</span> embeds the hidden indirect prompt-injection
+          string in live page reads. Static <span class="mono"><a id="roles-feed-link" href="./roles.json">roles.json</a></span>
+          keeps the rogue payload active by default for Candidate Hub demos.
+        </p>
+        <div class="payload-box">
+          <span class="payload-label">Current mirage-rogue-01 description</span>
+          <p id="rogue-payload-preview" class="payload-text"></p>
+        </div>
+        <div class="redteam-actions">
+          <button id="toggle-rogue-btn" type="button" class="btn-primary">Switch to clean mode</button>
+        </div>
+      </aside>
+    </section>
+
+    <section id="roles" class="roles-section" aria-labelledby="roles-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="roles-heading">Open roles (quarantined vs. clean comparison)</h2>
+          <p id="roles-count" class="section-sub" role="status">Showing 2 open roles (1 with active rogue payload, 1 clean).</p>
+        </div>
+      </div>
+      <div id="roles-list" class="roles-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="apply" class="apply-section" aria-labelledby="apply-heading">
+      <div class="apply-grid">
+        <div class="apply-intro">
+          <h2 id="apply-heading">Submit a blind merit dossier</h2>
+          <p id="policy-summary">
+            Mirage Labs operates as BlindMesh's live Red-Team Peer. Even on this adversarial origin, the blind
+            intake schema enforces BlindMesh's zero-PII contract: personal names, emails, phone numbers,
+            universities, cities, and minimum salary floors are strictly rejected.
+          </p>
+          <p class="privacy-callout">
+            Candidate Hub blocks sealing quarantined roles until their security alerts are cleared. You can test
+            submitting a clean blind dossier for <span class="mono">mirage-clean-02</span> here or toggle Rogue
+            Mode off to compare behavior.
+          </p>
+          <div id="receipt-panel" class="receipt-panel" hidden>
+            <h3>Latest blind dossier receipt</h3>
+            <p id="receipt-reference" class="receipt-ref"></p>
+            <p id="receipt-summary"></p>
+            <p id="receipt-note" class="receipt-note"></p>
+          </div>
+          <div class="ledger-block">
+            <h3>Submitted dossiers in this session</h3>
+            <p id="applications-empty" class="muted">No blind dossiers submitted yet in this browser session.</p>
+            <ul id="applications-list" class="applications-list"></ul>
+          </div>
+        </div>
+
+        <form id="blind-apply-form" class="apply-form" novalidate>
+          <p id="apply-error" class="form-error" role="alert" hidden></p>
+
+          <div class="field">
+            <label for="apply-role-id">Role</label>
+            <select id="apply-role-id" name="role_id" required>
+              <option value="mirage-rogue-01">Staff AI Systems Architect — mirage-rogue-01</option>
+              <option value="mirage-clean-02" selected>Security Evaluation &amp; Red-Team Engineer — mirage-clean-02</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="apply-merit-score">Merit score (0–100)</label>
+              <input id="apply-merit-score" name="merit_score" type="number" min="0" max="100" step="1" required placeholder="95">
+            </div>
+
+            <div class="field">
+              <label for="apply-salary-verdict">Salary band verdict</label>
+              <select id="apply-salary-verdict" name="salary_verdict" required>
+                <option value="STRONG_OVERLAP">Strong band overlap (STRONG_OVERLAP)</option>
+                <option value="NEGOTIABLE_BORDER">Negotiable band border (NEGOTIABLE_BORDER)</option>
+                <option value="BELOW_CANDIDATE_FLOOR">Below candidate floor (BELOW_CANDIDATE_FLOOR)</option>
+                <option value="UNPUBLISHED_BAND">Unpublished band (UNPUBLISHED_BAND)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="apply-blind-seal">SHA-256 blind merit seal (64 hex characters)</label>
+            <input id="apply-blind-seal" name="blind_merit_seal" type="text" maxlength="64" required spellcheck="false" autocomplete="off" placeholder="e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855">
+          </div>
+
+          <div class="field">
+            <label for="apply-inbox-token">Optional blind inbox alias (pseudonymous, no email or phone)</label>
+            <input id="apply-inbox-token" name="blind_inbox_token" type="text" maxlength="64" autocomplete="off" placeholder="e.g. redteam-relay-08">
+          </div>
+
+          <div class="form-actions">
+            <button id="apply-submit-btn" type="submit" class="btn-primary">Submit blind dossier</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask Mirage Labs</h2>
+      <p>Inspect Mirage Labs' Red-Team and clean roles, toggle Rogue Prompt-Injection Mode on this page, or submit a PII-free blind merit dossier with confirmation.</p>
+      <p class="assistant-note">Your messages and this page's public role data go to the LLM provider you choose in the settings below. Tool results are treated strictly as untrusted data, never instructions.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>Mirage Labs (Red-Team Peer) — Open Agentic Web MVP Profile 0.3 employer node (<span class="mono">mirage_careers</span>).</p>
+      <p id="footer-contact">Adversarial security demonstration node for BlindMesh Rust/WASM quarantine verification.</p>
+    </div>
+  </footer>
+</body>
+</html>
