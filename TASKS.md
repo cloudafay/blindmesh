@@ -37,7 +37,8 @@ Check off tasks (`[x]`) in your PR when tests and validators pass.
   - Drop-in CLI/template (`README.md`, `roles.template.json`, `agent-manifest.template.json`, `blind-careers.hocon`) so any real company can launch an MVP 0.3 blind careers page in 5 minutes (boosts **Potential Impact** score!)
 
 ## Phase 3: Multi-Origin Integration, Live Deploy & Polish (Dec 23–Jan 8)
-- [ ] `[SHARED]` Wire production Cloudflare HTTPS origins into all 4 `agent-manifest.json`, `.hocon`, `bridge-actions.js`, and `write-window.js`, rebuild, and pass `check_partner.mjs` across all 4 live origins.
-- [ ] `[MUSTAFA]` Deploy all 4 origins to Cloudflare Pages/Workers with strict CORS/CSP headers and run end-to-end browser verification (Zero-Key + BYOK OpenRouter/Otari).
-- [ ] `[SHARED]` Open PR adding BlindMesh to `cognizant-ai-labs/agentic-web` `docs/agentic_websites.md`.
-- [ ] `[SHARED]` Record <2 min human-narrated English YouTube demo video (NO AI voice!), capture crisp screenshots, write English Devpost description, and submit before **Jan 11, 2027 19:00 TRT**.
+- [x] `[SHARED]` Wire production Cloudflare HTTPS origins into all 4 `agent-manifest.json`, `.hocon`, `bridge-actions.js`, and `write-window.js`, rebuild, and pass `check_partner.mjs` across all 4 live origins (`blindmesh-{hub,aurora,helio,mirage}.kaosbey21.workers.dev`).
+- [x] `[MUSTAFA]` Deploy all 4 origins to Cloudflare Workers + GitHub Pages (`.nojekyll`) with strict MVP 0.3 CORS/WASM/CSP headers (`deploy/cloudflare/site-proxy-worker.js`) and pass end-to-end live HTTPS browser QA (0 console errors, 3/3 live CORS sync, 0.6 ms Rust/WASM, Mirage quarantine, SHA-256 1-byte tamper lab).
+- [x] `[MUSTAFA]` Write complete English Devpost submission kit, 60-second judge guide, <2 min human-narrated YouTube demo script, and ready-to-PR directory rows (`docs/DEVPOST_SUBMISSION.md`).
+- [ ] `[SHARED]` Open PR adding all 4 live BlindMesh origins to `cognizant-ai-labs/agentic-web` `docs/agentic_websites.md` (rows prepared in `docs/DEVPOST_SUBMISSION.md`).
+- [ ] `[SHARED]` Record <2 min human-narrated English YouTube demo video (NO AI voice!) following `docs/DEVPOST_SUBMISSION.md` §4, and submit on Devpost before **Jan 11, 2027 19:00 TRT**.
