@@ -24,9 +24,9 @@
     },
 
     "link_labels": {
-        "http://localhost:8081/aurora_careers": "Aurora Systems Careers",
-        "http://[::1]:8082/helio_careers": "Helio Climate Tech Careers",
-        "http://127.0.0.1:8083/mirage_careers": "Mirage Labs Careers (Red-Team Peer)"
+        "https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers": "Aurora Systems Careers",
+        "https://blindmesh-helio.kaosbey21.workers.dev/helio_careers": "Helio Climate Tech Careers",
+        "https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers": "Mirage Labs Careers (Red-Team Peer)"
     },
 
     "commondefs": {
@@ -108,9 +108,9 @@ How to work:
                 "website_toggle_shortlist_role",
                 "website_seal_blind_dossier",
                 "merit_privacy_auditor",
-                "http://localhost:8081/aurora_careers",
-                "http://[::1]:8082/helio_careers",
-                "http://127.0.0.1:8083/mirage_careers"
+                "https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers",
+                "https://blindmesh-helio.kaosbey21.workers.dev/helio_careers",
+                "https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers"
             ]
         },
         {

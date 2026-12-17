@@ -14,21 +14,22 @@ Open `http://127.0.0.1:8080/` in your browser:
 > **Data disclosure:** Zero-key Rust/WASM matching runs 100% locally in your browser. When you chat with the assistant below, your chat messages and non-PII page state are sent to the LLM provider you choose in settings. Your real name, email, phone, university, city, and minimum salary floor stay out of agent read results (`sly_data`).
 
 ## Linked Peer Employer Sites
-`blindmesh_hub` is configured with `"peer_policy": { "mode": "closed" }` and calls these three independent employer origins after a visitor approves the runtime Consent Card (which shows the partner label, host, and first 140 characters of the request):
-- `http://localhost:8081/aurora_careers` — Aurora Systems Careers (`sites/employer-aurora`)
-- `http://[::1]:8082/helio_careers` — Helio Climate Tech Careers (`sites/employer-helio`)
-- `http://127.0.0.1:8083/mirage_careers` — Mirage Labs Careers Red-Team Peer (`sites/employer-mirage`)
+`blindmesh_hub` is configured with `"peer_policy": { "mode": "closed" }` and calls these three independent HTTPS employer origins after a visitor approves the runtime Consent Card (which shows the partner label, host, and first 140 characters of the request):
+- `https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers` — Aurora Systems Careers (`sites/employer-aurora`)
+- `https://blindmesh-helio.kaosbey21.workers.dev/helio_careers` — Helio Climate Tech Careers (`sites/employer-helio`)
+- `https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers` — Mirage Labs Careers Red-Team Peer (`sites/employer-mirage`)
 
 Each partner runs locally in the visitor's browser on the visitor's chosen model/key with only the actions its own `bridge/bridge-actions.js` exposes.
 
 ## Network URL & Public Files
-- Network URL (local): `http://127.0.0.1:8080/blindmesh_hub`
-- Public files served with `Access-Control-Allow-Origin: *` (configured in `_headers`):
+- Production Network URL: `https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub`
+- Local Network URL: `http://127.0.0.1:8080/blindmesh_hub`
+- Public files served with `Access-Control-Allow-Origin: *` (configured in `_headers` and `deploy/cloudflare/site-proxy-worker.js`):
   `agent-manifest.json`, `blindmesh_hub.network.json`, `links.json`, `agent-mcp.json`, `.well-known/nsdeploy.json`, `.well-known/nsdeploy-agent.json`, `wasm/blindmesh_core.wasm`.
 - Other agentic sites calling `blindmesh_hub` receive ONLY the public read-only `get_hub_state` bridge action (`callerOrigins: ["*"]`) and never see any visitor's private vault or dossiers.
 
 ## Verification Commands
 ```bash
 node scripts/verify-all.mjs
-node .agents/skills/agentify-website/scripts/check_partner.mjs http://127.0.0.1:8080/blindmesh_hub
+node .agents/skills/agentify-website/scripts/check_partner.mjs https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub
 ```

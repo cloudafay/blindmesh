@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "blindmesh-hub",
+  "main": "site-proxy-worker.js",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true
+    },
+    "traces": {
+      "enabled": true
+    }
+  },
+  "vars": {
+    "SITE_DIR": "hub",
+    "UPSTREAM_BASE": "https://cloudafay.github.io/blindmesh/sites"
+  }
+}

@@ -178,7 +178,7 @@ class HubPage {
       this.showFeedback(
         sync.liveCount > 0
           ? `Synced ${sync.liveCount}/3 live employer origins via CORS.`
-          : "No local peer servers responded on ports 8081–8083; using published role snapshot.",
+          : "Peer employer origins could not be reached right now; using published role snapshot.",
         sync.liveCount > 0,
       );
       this.renderAll();

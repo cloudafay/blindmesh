@@ -5,9 +5,9 @@
 export class AuroraData {
   static EMPLOYER_NAME = "Aurora Systems";
 
-  static EMPLOYER_ORIGIN = "https://blindmesh-aurora.pages.dev";
+  static EMPLOYER_ORIGIN = "https://blindmesh-aurora.kaosbey21.workers.dev";
 
-  static CAREERS_URL = "https://blindmesh-aurora.pages.dev/";
+  static CAREERS_URL = "https://blindmesh-aurora.kaosbey21.workers.dev/";
 
   static WORK_MODES = ["all", "remote", "hybrid"];
 

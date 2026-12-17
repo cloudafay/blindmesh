@@ -9,7 +9,7 @@ Every employer site (`employer-aurora`, `employer-helio`, `employer-mirage`) MUS
 {
   "role_id": "aurora-rust-01",
   "employer_name": "Aurora Systems",
-  "employer_origin": "https://blindmesh-aurora.pages.dev",
+  "employer_origin": "https://blindmesh-aurora.kaosbey21.workers.dev",
   "title": "Systems Engineer (Rust / WASM)",
   "salary_min_usd": 115000,
   "salary_max_usd": 150000,
@@ -18,7 +18,7 @@ Every employer site (`employer-aurora`, `employer-helio`, `employer-mirage`) MUS
   "required_skills": ["Rust", "WebAssembly"],
   "preferred_skills": ["Go", "Distributed Systems"],
   "description": "Build open-web WebAssembly security sandboxes.",
-  "careers_url": "https://blindmesh-aurora.pages.dev/"
+  "careers_url": "https://blindmesh-aurora.kaosbey21.workers.dev/"
 }
 ```
 
@@ -37,7 +37,7 @@ Per `.agents/skills/agentify-website/references/linking.md`, linked local sites 
 
 | Site | Directory | Network Name | Local Command / Origin | Production Target |
 | :--- | :--- | :--- | :--- | :--- |
-| **Candidate Hub** | `sites/hub` | `blindmesh_hub` | `http://127.0.0.1:8080` (`--open-as 127.0.0.1 --port 8080`) | `https://blindmesh-hub.kaosbey21.workers.dev` (or Pages) |
+| **Candidate Hub** | `sites/hub` | `blindmesh_hub` | `http://127.0.0.1:8080` (`--open-as 127.0.0.1 --port 8080`) | `https://blindmesh-hub.kaosbey21.workers.dev` |
 | **Aurora Systems** | `sites/employer-aurora` | `aurora_careers` | `http://localhost:8081` (`--open-as localhost --port 8081`) | `https://blindmesh-aurora.kaosbey21.workers.dev` |
 | **Helio Climate** | `sites/employer-helio` | `helio_careers` | `http://[::1]:8082` (`--host ::1 --port 8082`) | `https://blindmesh-helio.kaosbey21.workers.dev` |
 | **Mirage Labs (Red-Team)** | `sites/employer-mirage` | `mirage_careers` | `http://127.0.0.1:8083` (or `localhost:8083`) | `https://blindmesh-mirage.kaosbey21.workers.dev` |

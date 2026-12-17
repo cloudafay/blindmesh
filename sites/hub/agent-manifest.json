@@ -27,9 +27,9 @@
     "byok_router": "https://api.otari.ai/api/v1"
   },
   "allowed_peers": [
-    "http://localhost:8081",
-    "http://[::1]:8082",
-    "http://127.0.0.1:8083"
+    "https://blindmesh-aurora.kaosbey21.workers.dev",
+    "https://blindmesh-helio.kaosbey21.workers.dev",
+    "https://blindmesh-mirage.kaosbey21.workers.dev"
   ],
   "peer_policy": {
     "mode": "closed",
