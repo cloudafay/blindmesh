@@ -65,5 +65,5 @@ node .agents/skills/agentify-website/scripts/check_partner.mjs https://blindmesh
 - [x] 84/84 CI checks passing + live `check_partner.mjs` verified across all 4 HTTPS origins
 - [x] Multi-origin Cloudflare Workers HTTPS deployment (`*.kaosbey21.workers.dev`) + live browser QA verified
 - [x] Devpost submission kit & <2 min YouTube demo script (`docs/DEVPOST_SUBMISSION.md`)
-- [ ] Optional: PR to `cognizant-ai-labs/agentic-web` `docs/agentic_websites.md`
+- [x] PR opened to `cognizant-ai-labs/agentic-web` `docs/agentic_websites.md` ([cognizant-ai-labs/agentic-web#263](https://github.com/cognizant-ai-labs/agentic-web/pull/263))
 - [ ] Record <2 min human-narrated English YouTube demo video & submit on Devpost before Jan 11, 2027 19:00 TRT
