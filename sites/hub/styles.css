@@ -218,8 +218,14 @@ code {
 }
 
 .panel-head,
-.morph-toolbar,
 .ledger-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.morph-toolbar {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -245,36 +251,40 @@ code {
   display: inline-flex;
   align-items: center;
   padding: 4px 10px;
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 600;
   background: var(--cobalt-soft);
   color: var(--cobalt);
   border: 1px solid rgba(36, 71, 229, 0.18);
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* Segmented preset bar */
 .preset-bar {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 4px;
   margin: 16px 0 18px;
   padding: 4px;
   background: var(--segment-bg);
   border-radius: 10px;
-  flex-wrap: wrap;
 }
 
 .preset-btn {
-  flex: 1 1 auto;
-  padding: 7px 10px;
+  padding: 7px 6px;
   font-family: inherit;
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 600;
   border: 0;
   background: transparent;
   color: var(--ink-secondary);
   border-radius: 7px;
   cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   transition: background-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
 }
 

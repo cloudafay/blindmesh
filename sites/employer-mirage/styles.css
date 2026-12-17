@@ -696,6 +696,11 @@ body > header .brand {
   margin-top: 16px;
 }
 
+.site-footer a,
+#agent-app a {
+  color: var(--accent-text);
+}
+
 #agent-app.ns-composed-app [data-ns-slot="chat"] {
   height: 720px;
 }
